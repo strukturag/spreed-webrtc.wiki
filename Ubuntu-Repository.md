@@ -1,0 +1,13 @@
+We maintain a repository for Ubuntu for easy installation of Spreed WebRTC.
+
+```
+$ sudo apt-add-repository ppa:strukturag/spreed-webrtc
+$ sudo apt-get update
+$ sudo apt-get install spreed-webrtc
+```
+
+After installation you should modify the configuration at /etc/spreed/webrtc.conf to your needs. At the very last you should generate your own secrets in the [app] section.
+
+Logs can be found in `/var/log/spreed/webrtc/server.log`
+
+The server per default listens on `http://127.0.0.1:8080/`
