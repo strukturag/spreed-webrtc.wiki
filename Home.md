@@ -9,6 +9,7 @@ Fully supported browsers (in order of recommendation):
 
 Partially supported browsers (results vary and all untested):
 
+ - Spreed Desktop Caller 0.4.0 or later
  - Firefox 22 or later
  - Opera 18 or later
  - Google Chrome 29 or later
