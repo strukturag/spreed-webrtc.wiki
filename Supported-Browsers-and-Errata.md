@@ -1,15 +1,13 @@
-Welcome to the spreed-speakfreely wiki!
 
 Fully supported browsers (in order of recommendation):
 
  - SRWare Iron 33 or later
  - Chromium 33 or later
  - Google Chrome 33 or later
-
+ - Spreed Desktop Caller 0.5 or later
 
 Partially supported browsers (results vary and all untested):
 
- - Spreed Desktop Caller 0.4.0 or later
  - Firefox 22 or later
  - Opera 18 or later
  - Google Chrome 29 or later
@@ -27,7 +25,7 @@ No longer supported browsers:
 
 Errata / known issues (newest first):
 
- - Firefox has problems connecting when used in certain network
+ - Firefox < 33 has problems connecting when used in certain network
    conditions which require use of reflection ICE peer.
  - Firefox does not completely work when there is no camera. If you do
    not have a camera and mic, make sure to not use Firefox.
@@ -42,7 +40,7 @@ Errata / known issues (newest first):
    media.navigator.*).
  - Firefox has no support to change the video resolution from Javacript
    (default of 640x480 can be changed in about:flags media.navigator.*)
- - Google Chrome capturing 1080p does transmit with 720p only.
- - Blackberry 10 is not supported.
+ - Blackberry is not supported (all versions).
  - Internet Explorer is not supported (all versions).
  - Safari is not supported (all versions).
+
