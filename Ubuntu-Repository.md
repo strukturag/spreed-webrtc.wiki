@@ -10,4 +10,4 @@ After installation you should modify the configuration at /etc/spreed/webrtc.con
 
 Logs can be found in `/var/log/spreed/webrtc/server.log`
 
-The server per default listens on `http://127.0.0.1:8080/`
+The server listens on `http://127.0.0.1:8080/` per default.
