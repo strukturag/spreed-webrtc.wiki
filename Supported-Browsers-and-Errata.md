@@ -1,10 +1,11 @@
-
 Fully supported browsers (in order of recommendation):
 
+ - Iridium Browser 39 or later
  - SRWare Iron 33 or later
  - Chromium 33 or later
  - Google Chrome 33 or later
- - Spreed Desktop Caller 0.5 or later
+ - Spreed Desktop Caller 0.7 or later
+
 
 Partially supported browsers (results vary and all untested):
 
@@ -27,8 +28,6 @@ Errata / known issues (newest first):
 
  - Firefox < 33 has problems connecting when used in certain network
    conditions which require use of reflection ICE peer.
- - Firefox does not completely work when there is no camera. If you do
-   not have a camera and mic, make sure to not use Firefox.
  - Chromium 32.0.1700.107 and all browser based on that version cannot
    do SCTP to all later Chromium versions. Do not use Chromium 32!!
  - Chat data and buddy data including image blob URLs are never released
@@ -38,7 +37,7 @@ Errata / known issues (newest first):
  - Firefox does not support to change the video frame rate from
    Javascript (default of 30 can be changed in about:flags
    media.navigator.*).
- - Firefox has no support to change the video resolution from Javacript
+ - Firefox has no support to change the video resolution from Javascript
    (default of 640x480 can be changed in about:flags media.navigator.*)
  - Blackberry is not supported (all versions).
  - Internet Explorer is not supported (all versions).
