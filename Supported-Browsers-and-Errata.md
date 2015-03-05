@@ -3,7 +3,7 @@ Fully supported browsers (in order of recommendation):
  - Iridium Browser 39 or later
  - Chromium 34 or later
  - Google Chrome 34 or later
- - Spreed Desktop Caller 0.7 or later
+ - Spreed.ME Desktop 0.7 or later
  - Firefox 36
 
 Partially supported browsers (results vary and all untested):
