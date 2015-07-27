@@ -3,7 +3,7 @@
 - Iridium Browser 39 or later
 - Chromium 38 or later
 - Google Chrome 38 or later
-- Spreed Desktop Caller 0.7 or later
+- Spreed Desktop Caller 0.9 or later
 - Firefox 38 or later
 
 ## Partially supported browsers (results vary and all untested)
