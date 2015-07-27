@@ -8,7 +8,7 @@
 
 ## Partially supported browsers (results vary and all untested)
 
-- Firefox 22 or later
+- Firefox 34 or later
 - Opera 21 or later
 - Google Chrome for Android 30 or later
 - Firefox Mobile for Android 24 or later
