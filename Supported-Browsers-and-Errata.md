@@ -35,4 +35,5 @@ These browser have old incompatible WebRTC implementations and do not work for v
 - File upload unshare events are not visible on the peers.
 - Blackberry is not supported (all versions).
 - Internet Explorer is not supported (all versions).
+- Edge is not supported (all versions).
 - Safari is not supported (all versions).
