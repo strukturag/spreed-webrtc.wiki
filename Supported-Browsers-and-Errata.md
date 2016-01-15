@@ -26,6 +26,7 @@ These browser have old incompatible WebRTC implementations and do not work for v
 
 ## Errata / known issues (newest first):
 
+- Chrome < 48 does not play audio from Firefox 42+ when Firefox sends no video / has no camera.
 - Firefox renegotiation not implemented. Firefox will hang up when renegotiation would be required.
 - Firefox does not support 16:9 ratio for non HD resolution. Videos
   will be zoomed in client side to 16:9 if not captured in 16:9.
